@@ -50,30 +50,18 @@
   }
 }
 
-#root {
-  width: 1126px;
-  max-width: 100%;
-  margin: 0 auto;
-  text-align: center;
-  border-inline: 1px solid var(--border);
-  min-height: 100svh;
-  display: flex;
-  flex-direction: column;
-  box-sizing: border-box;
-}
-
 body {
   margin: 0;
 }
 
-h1,
-h2 {
+.heading,
+.title {
   font-family: var(--heading);
   font-weight: 500;
   color: var(--text-h);
 }
 
-h1 {
+h1, .heading {
   font-size: 56px;
   letter-spacing: -1.68px;
   margin: 32px 0;
@@ -82,7 +70,7 @@ h1 {
     margin: 20px 0;
   }
 }
-h2 {
+h2, .title {
   font-size: 24px;
   line-height: 118%;
   letter-spacing: -0.24px;
@@ -90,6 +78,24 @@ h2 {
   @media (max-width: 1024px) {
     font-size: 20px;
   }
+}
+
+.subheading{
+  margin: 20px 0;
+  padding-top: 20px;
+  border-top: 1px solid #ccc;
+}
+.page-heading{
+  background: linear-gradient(30deg, #3535fc, #9632fb);
+  padding: 5px 0;
+  line-height: normal;
+  font-size: 50px;
+  font-weight: 600;
+  color: #fff;
+  letter-spacing: 2px;
+  text-align: center;
+  margin-bottom: 10px;
+  clip-path: polygon(10% 0%, 100% 0%, 90% 100%, 0% 100%);
 }
 p {
   margin: 0;
@@ -108,4 +114,111 @@ code {
   line-height: 135%;
   padding: 4px 8px;
   background: var(--code-bg);
+}
+
+.container{
+  max-width: 1400px;
+  padding: 0 10px;
+  margin: 20px auto;
+}
+
+.topic-grid{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.topic{
+  width: 100%;
+  padding: 20px 10px;
+  background-color: #aa3bff;
+  color: #fff;
+  font-size: 20px;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 14px;
+  text-align: center;
+  transition: all .3s ease-in;
+}
+
+.topic:hover{
+  background-color: #8a1bfa;
+  transition: all .3s ease-out;
+}
+
+.logo{
+  margin-right: 20px;
+}
+.navMenu{
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 16px 10px;
+  border-bottom: 1px solid #ccc;
+}
+.navlink{
+  color: #fff;
+  text-decoration: none;
+  text-transform: capitalize;
+  font-size: 16px;
+  font-weight: 400;
+}
+.navlink.active{
+  color: #f3f4f6;
+  font-weight: 700;
+}
+.navlink:hover{
+  color: rgb(176, 249, 249);
+}
+
+.counter-box{
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.count-btn{
+  max-width: 120px;
+  padding: 10px;
+  background-color: #6b6375;
+  border: none;
+  font-weight: 600;
+}
+.msg p{
+  padding: 6px;
+  font-size: 15px;
+  font-weight: 500;
+}
+.red{
+  background-color: #fe9595;
+  color: red;
+}
+.blue{
+  background-color: #8484fe;
+  color: #2727fb;
+}
+
+.flex{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+form{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+input, .form-field{
+  width: 25%;
+  padding: 8px 4px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #fff;
+}
+.form-btn {
+  max-width: 120px;
+  padding: 10px;
+  background-color: rgb(0, 157, 255);
+  border: none;
+  font-weight: 600;
 }
